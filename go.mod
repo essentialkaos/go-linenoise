@@ -1,4 +1,4 @@
-module github.com/essentialkaos/go-linenoise/v3
+module github.com/essentialkaos/go-linenoise/v4
 
 go 1.25
 

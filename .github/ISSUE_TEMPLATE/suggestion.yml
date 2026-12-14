@@ -10,7 +10,7 @@ body:
     attributes:
       value: |
         > [!IMPORTANT]  
-        > Before you open an issue, search GitHub Issues for a similar feature requests. If so, please add a 👍 reaction to the existing issue.
+        > Before you open an issue, search GitHub Issues for similar feature requests. If so, please add a 👍 reaction to the existing issue.
         >
         > Opening a feature request kicks off a discussion. Requests may be closed if we're not actively planning to work on them.
 

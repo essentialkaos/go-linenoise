@@ -1,7 +1,7 @@
 <p align="center"><a href="#readme"><img src=".github/images/card.svg"/></a></p>
 
 <p align="center">
-  <a href="https://kaos.sh/g/go-linenoise.v3"><img src=".github/images/godoc.svg"/></a>
+  <a href="https://kaos.sh/g/go-linenoise.v4"><img src=".github/images/godoc.svg"/></a>
   <a href="https://kaos.sh/y/go-linenoise"><img src="https://kaos.sh/y/62566f1198b14e67998f9e47dfff6c3a.svg" alt="Codacy badge" /></a>
   <a href="https://kaos.sh/w/go-linenoise/ci"><img src="https://kaos.sh/w/go-linenoise/ci.svg" alt="GitHub Actions CI Status" /></a>
   <a href="https://kaos.sh/w/go-linenoise/codeql"><img src="https://kaos.sh/w/go-linenoise/codeql.svg" alt="GitHub Actions CodeQL Status" /></a>
@@ -12,9 +12,7 @@
 
 <br/>
 
-`go-linenoise` is a Go package wrapping the [linenoise](https://github.com/antirez/linenoise) C library. Since `v3` we use [@yhirose](https://github.com/yhirose) [fork](https://github.com/yhirose/linenoise/tree/utf8-support) with UTF-8 support.
-
-This is fork of [go.linenoise](https://github.com/GeertJohan/go.linenoise) package used in [𝗘𝗞](https://github.com/essentialkaos) projects.
+This is a fork of the [go.linenoise](https://github.com/GeertJohan/go.linenoise) package used in [𝗘𝗞](https://github.com/essentialkaos) projects.
 
 ### Example
 
@@ -26,7 +24,7 @@ package main
 import (
   "fmt"
 
-  linenoise "github.com/essentialkaos/go-linenoise/v3"
+  linenoise "github.com/essentialkaos/go-linenoise/v4"
 )
 
 // ////////////////////////////////////////////////////////////////////////// //
@@ -53,7 +51,7 @@ func main() {
 
 ### Contributing
 
-Before contributing to this project please read our [Contributing Guidelines](https://github.com/essentialkaos/.github/blob/master/CONTRIBUTING.md).
+Before contributing to this project, please read our [Contributing Guidelines](https://github.com/essentialkaos/.github/blob/master/CONTRIBUTING.md).
 
 ### License
 

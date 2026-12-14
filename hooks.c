@@ -8,6 +8,8 @@ void linenoiseSetupCompletionCallbackHook() {
 }
 
 void linenoiseSetupHintCallbackHook() {
-  linenoiseSetEncodingFunctions(linenoiseUtf8PrevCharLen, linenoiseUtf8NextCharLen, linenoiseUtf8ReadCode);
-  linenoiseSetHintsCallback(linenoiseGoHintCallbackHook);
+	linenoiseSetHintsCallback(linenoiseGoHintCallbackHook);
+
+	// Hints are allocated by C.CString (malloc), so libc free releases them
+	linenoiseSetFreeHintsCallback(free);
 }
