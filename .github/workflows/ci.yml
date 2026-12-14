@@ -36,6 +36,15 @@ jobs:
       - name: Download dependencies
         run: make deps
 
+      - name: Run vet
+        run: make vet
+
+      - name: Build without cgo
+        run: |
+          CGO_ENABLED=0 go build ./...
+          CGO_ENABLED=0 go vet ./...
+          CGO_ENABLED=0 go test ./...
+
       - name: Run tests
         run: make test
 
