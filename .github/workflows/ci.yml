@@ -26,15 +26,24 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Go
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           go-version: ${{ matrix.go }}
 
       - name: Download dependencies
         run: make deps
+
+      - name: Run vet
+        run: make vet
+
+      - name: Build without cgo
+        run: |
+          CGO_ENABLED=0 go build ./...
+          CGO_ENABLED=0 go vet ./...
+          CGO_ENABLED=0 go test ./...
 
       - name: Run tests
         run: make test
@@ -51,10 +60,10 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Go
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           go-version: ${{ matrix.go }}
 
@@ -70,7 +79,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Check spelling
         uses: crate-ci/typos@master
